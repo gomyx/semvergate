@@ -1,0 +1,20 @@
+{
+    "name": "gomyx/semvergate",
+    "description": "Semantic version range checker for PHP: tests whether a version satisfies caret, tilde, wildcard and comparison constraints like ^1.2 || >=2.0 <3.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "experimental"
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "SemverGate\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
